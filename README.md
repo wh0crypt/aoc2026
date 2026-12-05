@@ -15,7 +15,7 @@ Advent of Code 2026 solutions.
 Configure the build directory once:
 
 ```bash
-cmake -B build
+cmake -B build .
 ```
 
 Build all exercises:
